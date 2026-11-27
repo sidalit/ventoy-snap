@@ -9,7 +9,12 @@ description: |
   Copy images onto the drive and select one from the boot menu.
 
   This snap provides the command-line installer and Ventoy's official local
-  Web UI. Run sudo ventoy.web and open http://127.0.0.1:24680.
+  Web UI. Before running either installer, connect:
+
+     sudo snap connect ventoy:block-devices
+     sudo snap connect ventoy:mount-observe
+
+  For the Web UI, run sudo ventoy.web and open http://127.0.0.1:24680.
   Unmount the target drive before installing or updating Ventoy.
 license: GPL-3.0-or-later
 grade: stable

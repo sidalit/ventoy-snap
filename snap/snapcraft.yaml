@@ -1,6 +1,6 @@
 name: ventoy
 base: core26
-version: '1.1.18'
+version: '1.1.19'
 title: Ventoy
 icon: snap/gui/ventoy.png
 summary: Create and update multiboot USB drives

@@ -6,7 +6,7 @@
 
 **Create and update multiboot USB drives**
 
-[![Ventoy](https://snapcraft.io/ventoy/badge.svg)](https://snapcraft.io/ventoy)
+[![ventoy](https://snapcraft.io/ventoy/badge.svg)](https://snapcraft.io/ventoy)
 [![Base: core26](https://img.shields.io/badge/Base-core26-2C8C3C?logo=canonical&logoColor=white)](https://snapcraft.io/core26)
 ![Confinement: strict](https://img.shields.io/badge/Confinement-strict-2C8C3C)
 [![Maintainer: sidaliteir](https://img.shields.io/badge/Maintainer-sidaliteir-2C8C3C?logo=snapcraft&logoColor=white)](https://snapcraft.io/publisher/sidaliteir)
